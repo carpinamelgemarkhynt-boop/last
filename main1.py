@@ -1,2 +1,2 @@
-print("branch")
-print("another branch")
+print("main")
+print("another main")
